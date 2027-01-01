@@ -403,3 +403,6 @@ ASALocalRun/
 
 # Local History for Visual Studio
 .localhistory/
+
+# Claude Code: approved commands are saved here, with any password or key typed in them
+**/.claude/settings.local.json
